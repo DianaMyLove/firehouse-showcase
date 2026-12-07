@@ -547,3 +547,32 @@ footer{border-top:1px solid var(--line);padding:25px 24px;display:flex;justify-c
     font-size: 13px;
   }
 }
+
+/* Firehouse Sentinel */
+.sentinel-art {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 1.5rem auto;
+    border-radius: 12px;
+}
+.sentinel-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+.sentinel-stats > div {
+    padding: 1rem;
+    border: 1px solid rgba(128,128,128,.35);
+    border-radius: 10px;
+}
+.sentinel-stats strong {
+    display: block;
+    font-size: 1.8rem;
+}
+.sentinel-stats span {
+    display: block;
+    font-size: .9rem;
+}
